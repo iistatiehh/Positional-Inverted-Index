@@ -1,0 +1,2 @@
+Students at An-Najah National University study computer science and artificial intelligence.
+They learn about information retrieval and build positional inverted indexes.
